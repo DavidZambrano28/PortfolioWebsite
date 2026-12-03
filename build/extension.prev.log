@@ -1,3 +1,3 @@
-{"level":"INFO","time":1795818130469,"source":"extension","module":"Analytics","msg":"Usage telemetry disabled; PostHog analytics disabled"}
-{"level":"INFO","time":1795818131131,"source":"extension","module":"Analytics","msg":"Usage telemetry disabled; PostHog analytics disabled"}
-{"level":"INFO","time":1795826625955,"source":"extension","module":"RustRpc","code":0,"signal":null,"msg":"child exited"}
+{"level":"INFO","time":1795893344469,"source":"extension","module":"Analytics","msg":"Usage telemetry disabled; PostHog analytics disabled"}
+{"level":"INFO","time":1795893345285,"source":"extension","module":"Analytics","msg":"Usage telemetry disabled; PostHog analytics disabled"}
+{"level":"INFO","time":1795926119755,"source":"extension","module":"RustRpc","code":0,"signal":null,"msg":"child exited"}
